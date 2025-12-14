@@ -1,4 +1,4 @@
-- check which RESET_PIN is used in your adapter (see hardware revisions)
+- check which RESET_PIN is used in your adapter (see [hardware revisions](../Hardware-revisions))
   - note: RESET_PIN has been changing in different software versions. The defined value refers to latest software revision. If the value doesn't work, you may try also pin ESP-RX/FROM-EBUS
 - disconnect device from bus
 - connect RESET_PIN and GND pins using a wire
