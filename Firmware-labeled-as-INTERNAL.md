@@ -1,4 +1,4 @@
-Firmware labeled as `INTERNAL` enables the device to operate independently as an eBUS device, eliminating the need for external control software like ebusd. This firmware is powered by the ebus library, which can be found at [C++ library for eBUS communication](https://github.com/yuhu-/ebus). To assess both passively received and actively sent commands, these must be installed in the internal command store. The outcomes of evaluated messages can be saved in this store, actively sent via MQTT, or accessed through HTTP.
+Firmware labeled as `INTERNAL` enables the device to operate independently as an eBUS device, eliminating the need for external control software like ebusd. To assess both passively received and actively sent commands, these must be installed in the internal command store. The outcomes of evaluated messages can be saved in this store, actively sent via MQTT, or accessed through HTTP.
 
 **Key Features:**
 
@@ -14,3 +14,5 @@ Firmware labeled as `INTERNAL` enables the device to operate independently as an
 - **Message Forwarding:** Messages recognized through patterns can be forwarded via MQTT.
 - **Value Reading/Writing:** The system allows reading values from stored commands via MQTT and writing values using these commands.
 - **Home Assistant Auto Discovery:** Available for certain types of devices.
+
+This firmware is powered by the ebus library, which can be found at [C++ library for eBUS communication](https://github.com/yuhu-/ebus). 
