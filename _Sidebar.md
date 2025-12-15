@@ -1,0 +1,11 @@
+* [Home](Home)
+* [1. Quickstart](1.-Quickstart)
+* [2. Hardware revisions](2.-Hardware-revisions)
+* [3. Troubleshooting](3.-Troubleshooting)
+* [4. Config reset](4.-Config-reset)
+* [5. Upgrading](5.-Upgrading)
+* [6. Firmware INTERNAL](6.-Firmware-INTERNAL)
+  * [6.1 MQTT support](6.1-MQTT-support)
+  * [6.2 HTTP endpoints](6.2-HTTP-endpoints)
+  * [6.3 Home Assistant support](6.3-Home-Assistant-support)
+
