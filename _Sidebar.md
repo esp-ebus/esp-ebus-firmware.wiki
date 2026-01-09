@@ -7,5 +7,5 @@
 * [6. Firmware INTERNAL](6.-Firmware-INTERNAL)
   * [6.1 MQTT](6.1-MQTT)
   * [6.2 HTTP](6.2-HTTP)
-  * [6.3 Home Assistant](6.3-Home-Assistant-support)
+  * [6.3 Home Assistant](6.3-Home-Assistant)
 
