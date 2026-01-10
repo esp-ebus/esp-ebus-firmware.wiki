@@ -9,4 +9,5 @@
   * [6.2 HTTP](6.2-HTTP)
   * [6.3 Home Assistant](6.3-Home-Assistant)
   * [6.4 Command definition](6.4-Command-definition)
+  * [6.5 Configuration](6.5-Configuration)
 
