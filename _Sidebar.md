@@ -4,7 +4,7 @@
 * [3. Troubleshooting](3.-Troubleshooting)
 * [4. Config reset](4.-Config-reset)
 * [5. Upgrading](5.-Upgrading)
-* [6. Firmware INTERNAL](6.-Firmware-INTERNAL)
+* [6. INTERNAL firmware](6.-INTERNAL-firmware)
   * [6.1 MQTT](6.1-MQTT)
   * [6.2 HTTP](6.2-HTTP)
   * [6.3 Home Assistant](6.3-Home-Assistant)
