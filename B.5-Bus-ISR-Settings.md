@@ -1,4 +1,4 @@
-### Introduction
+## B.5 Bus ISR Settings
 
 When configuring bus operation, the **Bus ISR Window** and the **Bus ISR Offset** are crucial parameters that influence the timing and effectiveness of Interrupt Service Routines (ISRs).
 

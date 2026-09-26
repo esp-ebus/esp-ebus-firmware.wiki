@@ -1,11 +1,10 @@
-## Introduction
+## B. INTERNAL firmware (legacy)
 
 Firmware labeled as `INTERNAL` enables the device to operate independently as an eBUS device, eliminating the need for external control software like ebusd. To assess both passively received and actively sent commands, these must be installed in the internal command store. The outcomes of evaluated messages can be saved in this store, actively sent via MQTT, or accessed through HTTP.
 
 **Key Features:**
 
 - **Port Access:** Read and write operations are facilitated through ports 3333, 3334, and 3335 (supporting the ebusd enhanced protocol).
-- **Status Queries:** Status checks can be conducted through port 5555.
 - **Internal Command Store:** Supports both active and passive commands.
 - **Command Installation:** Commands can be installed via MQTT or HTTP uploads.
 - **Persistent Storage:** Installed commands are saved in NVS memory and automatically loaded upon device restart.

@@ -1,4 +1,4 @@
-### Introduction
+## B.4 Command definition
 
 The command definition describes the structure and parameters required for configuring commands. This definition provides a comprehensive framework that enables efficient command execution, integration with Home Assistant, and the management of values ​​such as temperature and other sensor data.
 

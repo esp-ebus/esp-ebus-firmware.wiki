@@ -1,4 +1,4 @@
-### Introduction
+## B.1 MQTT
 
 MQTT support can be enabled globally on the configuration webpage. For a minimal configuration, at least the IP address or hostname of the MQTT server must be specified.
 At the configuration web page you can set

@@ -1,4 +1,4 @@
-### Introduction
+## B.3 Home Assistant
 
 Home Assistant support can be globally activated on the configuration web page.
 - Once Home Assistant support is activated there will be the followed MQTT topics created under **homeassistant**.

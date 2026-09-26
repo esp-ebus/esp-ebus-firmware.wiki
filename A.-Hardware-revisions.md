@@ -1,3 +1,5 @@
+## A. Hardware revisions
+
 This page lists adapter hardware revisions together with specifics for each one. 
 
 Each revision shows only change from the previous one.

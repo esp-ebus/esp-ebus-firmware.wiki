@@ -1,4 +1,4 @@
-### Introduction
+## B.2 HTTP
 
 This page provides a comprehensive overview of the available HTTP endpoints. Each endpoint is designed to facilitate user interactions, manage system configurations, and retrieve essential data such as status, commands, values, devices, statistics, and logs. Whether you're a developer integrating with the API or a user exploring the functionality, this page serves as your resource for understanding how to effectively interact with the system. Explore the endpoints below to find the functionalities that best suit your needs.
 
