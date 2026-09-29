@@ -4,10 +4,29 @@ Welcome to the esp-arduino-ebus wiki!
 
 For quick setup see the [1. Quickstart](1.-Quickstart)
 
-For communicating over the bus you have two options:
+## Firmware modes
 
-1. Bridge mode with [ebusd](https://github.com/john30/ebusd/wiki) on another host — see [5. Bridge mode](5.-Bridge-mode).
-2. Use firmware with the ["INTERNAL" feature](6.-INTERNAL-firmware-current) (recommended)
+The adapter supports two firmware modes:
+
+- **Bridge** (`esp32-c3`) — an external client such as
+  [ebusd](https://github.com/john30/ebusd/wiki) owns bus participation;
+  see [5. Bridge mode](5.-Bridge-mode).
+- **INTERNAL** (`esp32-c3-internal*`) — the adapter participates on the
+  bus itself; an external controller is not required. See
+  [6. INTERNAL firmware (current)](6.-INTERNAL-firmware-current).
+
+Both modes accept external eBUS clients over TCP. In INTERNAL mode, these
+connections are served by the eBUS library's built-in client manager
+while the adapter continues its own bus participation.
+
+| Port | Client type | Use |
+| ---- | ----------- | --- |
+| 3333 | Regular | Raw byte bridge (read/write), e.g. ebusd. |
+| 3334 | Read-only | Passive bus tap; transmitted data is discarded. |
+| 3335 | Enhanced | Enhanced eBUS client protocol, e.g. ebusd. |
+
+These TCP ports carry eBUS traffic. The web UI/HTTP and MQTT are separate
+interfaces for device configuration, decoded values, and monitoring.
 
 ## Pages
 
