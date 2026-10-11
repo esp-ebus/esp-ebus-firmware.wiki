@@ -22,7 +22,7 @@ while the adapter continues its own bus participation.
 | Port | Client type | Use |
 | ---- | ----------- | --- |
 | 3333 | Regular | Raw byte bridge (read/write), e.g. ebusd. |
-| 3334 | Read-only | Passive bus tap; transmitted data is discarded. |
+| 3334 | Read-only | Passive tap; transmitted data is discarded. Bridge mode forwards every byte unfiltered; INTERNAL firmware serves the framed event stream. |
 | 3335 | Enhanced | Enhanced eBUS client protocol, e.g. ebusd. |
 
 These TCP ports carry eBUS traffic. The web UI/HTTP and MQTT are separate
