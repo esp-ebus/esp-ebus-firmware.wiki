@@ -11,6 +11,7 @@
   * [6.4 MQTT](6.4-MQTT)
   * [6.5 Home Assistant](6.5-Home-Assistant)
   * [6.6 First boot & troubleshooting](6.6-First-boot-and-troubleshooting)
+* [7. FAQ](7-FAQ)
 * [A. Hardware revisions](A.-Hardware-revisions)
 * [B. INTERNAL firmware (legacy)](B.-INTERNAL-firmware-legacy)
   * [B.1 MQTT](B.1-MQTT)
